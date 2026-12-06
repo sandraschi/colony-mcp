@@ -32,3 +32,7 @@ mcpb/src/
 # Runtime log output (empty placeholder files, regenerated on launch)
 logs/
 
+
+# BUG-097 extension
+*.bak-*
+*.bak-sync
