@@ -36,3 +36,6 @@ logs/
 # BUG-097 extension
 *.bak-*
 *.bak-sync
+
+# editor and agent backup files
+*.bak_*
